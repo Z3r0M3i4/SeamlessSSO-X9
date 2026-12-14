@@ -1,0 +1,23 @@
+# Seamless SSO X9 - Requirements
+# Azure AD Email Enumerator
+# Created by: zeromeia
+
+# HTTP Requests - conjunto completo fixado para resolução determinística
+requests==2.34.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+urllib3==2.8.0
+
+# Note: All other dependencies are part of Python standard library:
+# - argparse
+# - json
+# - csv
+# - logging
+# - random
+# - time
+# - sys
+# - pathlib
+# - typing
+# - datetime
+# - contextlib
